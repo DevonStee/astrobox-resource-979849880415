@@ -101,6 +101,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "ZOOM DIAL SINGULARITY",
+        "description": "ZOOM DIAL SINGULARITY — zoomed dial, a laser shooting into a black hole\n\nJust look at the pictures, my brain cells are dead\nThe new version is out, with a more three-dimensional black hole effect.\n\nCurrently supports Xiaomi Smart Band 10 / 11 (incl. NFC) / 9 Pro / 10 Pro\nSee the animated effects on Xiaohongshu (RedNote); follow me @叫我Brin就好."
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
